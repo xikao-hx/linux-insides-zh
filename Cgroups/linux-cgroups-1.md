@@ -428,7 +428,7 @@ struct cgroup_subsys cpuset_cgrp_subsys = {
 
 如果你有任何问题或建议，可以写评论给我，也可以在 [twitter](https://twitter.com/0xAX) 上联系我。
 
-**请注意，英语不是我的第一语言，对于任何不便，我深表歉意。如果你发现任何错误，请给我发送一个 PR 到 [linux-insides](https://github.com/0xAX/linux-insides).**
+**请注意，英语不是我的第一语言，对于任何不便，我深表歉意。如果你发现任何错误，请给我发送一个 PR 到 [linux-insides](https://gitee.com/linuxer-best/linux-insides-zh_LTS).**
 
 链接
 --------------------------------------------------------------------------------

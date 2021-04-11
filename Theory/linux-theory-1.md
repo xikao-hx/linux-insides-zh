@@ -256,6 +256,6 @@ readelf -s vmlinux | grep ffffffff81000000
 * [Paging on Wikipedia](http://en.wikipedia.org/wiki/Paging)
 * [Intel 64 and IA-32 architectures software developer's manual volume 3A](http://www.intel.com/content/www/us/en/processors/architectures-software-developer-manuals.html)
 * [MMU](http://en.wikipedia.org/wiki/Memory_management_unit)
-* [ELF64](https://github.com/0xAX/linux-insides/blob/master/Theory/ELF.md)
+* [ELF64](https://gitee.com/linuxer-best/linux-insides-zh_LTS/blob/master/Theory/ELF.md)
 * [Documentation/x86/x86_64/mm.txt](https://github.com/torvalds/linux/blob/master/Documentation/x86/x86_64/mm.txt)
 * [Last part - Kernel booting process](http://0xax.gitbooks.io/linux-insides/content/Booting/linux-bootstrap-5.html)
