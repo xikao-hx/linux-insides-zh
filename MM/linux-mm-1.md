@@ -146,7 +146,6 @@ static struct memblock_region memblock_physmem_init_regions[INIT_PHYSMEM_REGIONS
 
 这个限制是 `0xffffffffffffffff`.
 
-On this step the initialization of the `memblock` structure has been finished and we can look on the Memblock API.
 到此为止 `memblock` 结构体的初始化就结束了，我们可以开始看内存块相关 API 了。
 
 内存块应用程序接口
